@@ -1,4 +1,11 @@
 {
+  "name": "medcontrol-supabase-js",
+  "version": "1.0.0",
+  "description": "MedControl com Node.js, Express e Supabase",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
   "dependencies": {
     "@supabase/supabase-js": "^2.108.1",
     "cors": "^2.8.6",
